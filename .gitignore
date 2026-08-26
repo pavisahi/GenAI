@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/
+.DS_Store
+
+# Keep original survey source files local and out of deployment.
+data/raw/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Keep generated caches and local artifacts out of Git.
+*.pyc
+*.log
